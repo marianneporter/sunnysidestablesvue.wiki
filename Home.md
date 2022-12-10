@@ -1,4 +1,4 @@
-## Welcome to the Wiki for the Sunnystables Vue Demo**
+## Welcome to the Wiki for the Sunnystables Vue Demo
 
 ### Description:
 
